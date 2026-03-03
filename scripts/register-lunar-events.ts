@@ -10,6 +10,7 @@ export const MAX_END_YEAR = 2050;
 export const DEFAULT_CALENDAR_ID = "primary";
 export const PRIVATE_PROP_KEY = "openclaw_key";
 export const LIBRARY_NAME = "@fullstackfamily/manseryeok";
+export const FAMILY_CALENDAR_ID = "family09625211215946104196@group.calendar.google.com";
 
 type LunarDefinitionBase = {
   key: string;
@@ -72,6 +73,7 @@ export const BIRTHDAYS: BirthdayDefinition[] = [
     birthYear: 1960,
     lunarMonth: 1,
     lunarDay: 4,
+    calendarId: FAMILY_CALENDAR_ID,
   },
   {
     key: "dad",
@@ -80,6 +82,7 @@ export const BIRTHDAYS: BirthdayDefinition[] = [
     birthYear: 1955,
     lunarMonth: 5,
     lunarDay: 22,
+    calendarId: FAMILY_CALENDAR_ID,
   },
   {
     key: "dad_in_law",
@@ -88,6 +91,7 @@ export const BIRTHDAYS: BirthdayDefinition[] = [
     birthYear: 1958,
     lunarMonth: 1,
     lunarDay: 28,
+    calendarId: FAMILY_CALENDAR_ID,
   },
   {
     key: "mom_in_law",
@@ -96,6 +100,7 @@ export const BIRTHDAYS: BirthdayDefinition[] = [
     birthYear: 1963,
     lunarMonth: 2,
     lunarDay: 27,
+    calendarId: FAMILY_CALENDAR_ID,
   },
   {
     key: "grandma_in_law",
@@ -104,6 +109,7 @@ export const BIRTHDAYS: BirthdayDefinition[] = [
     birthYear: 1937,
     lunarMonth: 1,
     lunarDay: 22,
+    calendarId: FAMILY_CALENDAR_ID,
   },
 ];
 
@@ -113,12 +119,14 @@ export const ANNIVERSARIES: AnniversaryDefinition[] = [
     title: "외할아버지 기일",
     lunarMonth: 4,
     lunarDay: 3,
+    calendarId: FAMILY_CALENDAR_ID,
   },
   {
     key: "grandma_memorial",
     title: "외할머니 기일",
     lunarMonth: 10,
     lunarDay: 11,
+    calendarId: FAMILY_CALENDAR_ID,
   },
 ];
 
